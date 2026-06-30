@@ -1,0 +1,6 @@
+@Job_Board_Graduation_Project_HostAddress = http://localhost:5157
+
+GET {{Job_Board_Graduation_Project_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

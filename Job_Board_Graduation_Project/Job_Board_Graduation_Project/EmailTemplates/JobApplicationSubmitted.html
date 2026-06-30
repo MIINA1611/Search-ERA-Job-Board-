@@ -1,0 +1,74 @@
+﻿<div style="text-align: center; margin-bottom: 25px;">
+    <div style="display: inline-block; width: 80px; height: 80px; background-color: #FFF4ED; border-radius: 50%; line-height: 80px; font-size: 40px;">
+        📨
+    </div>
+</div>
+
+<h2 style="color: #1F2937; font-size: 24px; font-weight: 700; margin: 0 0 15px 0; text-align: center;">
+    Application Submitted!
+</h2>
+
+<p style="color: #4B5563; font-size: 16px; line-height: 1.6; margin: 0 0 20px 0; text-align: center;">
+    Hi <strong style="color: #E97730;">{{USER_NAME}}</strong>,
+</p>
+
+<p style="color: #4B5563; font-size: 15px; line-height: 1.7; margin: 0 0 25px 0;">
+    Great news! Your application has been successfully submitted. Here are the details:
+</p>
+
+<!-- Job Details Card -->
+<div style="background-color: #FFF4ED; border-radius: 12px; padding: 25px; margin: 25px 0; border: 1px solid #FED7AA;">
+    <h3 style="color: #1F2937; font-size: 18px; font-weight: 700; margin: 0 0 8px 0;">
+        {{JOB_TITLE}}
+    </h3>
+    <p style="color: #E97730; font-size: 15px; font-weight: 600; margin: 0 0 15px 0;">
+        🏢 {{COMPANY_NAME}}
+    </p>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" style="margin-top: 15px;">
+        <tr>
+            <td style="padding: 8px 0; color: #6B7280; font-size: 13px; width: 35%;">
+                📍 Location:
+            </td>
+            <td style="padding: 8px 0; color: #1F2937; font-size: 13px; font-weight: 500;">
+                {{JOB_LOCATION}}
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 8px 0; color: #6B7280; font-size: 13px;">
+                📅 Applied On:
+            </td>
+            <td style="padding: 8px 0; color: #1F2937; font-size: 13px; font-weight: 500;">
+                {{APPLICATION_DATE}}
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 8px 0; color: #6B7280; font-size: 13px;">
+                🔖 Application ID:
+            </td>
+            <td style="padding: 8px 0; color: #1F2937; font-size: 13px; font-weight: 500;">
+                #{{APPLICATION_ID}}
+            </td>
+        </tr>
+    </table>
+</div>
+
+<p style="color: #4B5563; font-size: 15px; line-height: 1.7; margin: 25px 0;">
+    The hiring team will review your application and get back to you soon. You can track your application status anytime from your dashboard.
+</p>
+
+<!-- CTA Button -->
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+    <tr>
+        <td align="center" style="padding: 15px 0;">
+            <a href="{{TRACK_APPLICATION_LINK}}" style="display: inline-block; padding: 14px 40px; background: linear-gradient(135deg, #E97730 0%, #D65A1A 100%); color: #FFFFFF; text-decoration: none; border-radius: 50px; font-size: 15px; font-weight: 600; box-shadow: 0 4px 14px rgba(233, 119, 48, 0.4);">
+                Track Application
+            </a>
+        </td>
+    </tr>
+</table>
+
+<p style="color: #6B7280; font-size: 14px; margin: 30px 0 0 0;">
+    Best of luck! 🍀<br>
+    <strong style="color: #E97730;">The Searchera Team</strong>
+</p>

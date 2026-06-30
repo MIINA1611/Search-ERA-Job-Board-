@@ -1,0 +1,84 @@
+﻿<div style="text-align: center; margin-bottom: 25px;">
+    <div style="display: inline-block; width: 80px; height: 80px; background-color: #FFF4ED; border-radius: 50%; line-height: 80px; font-size: 40px;">
+        🔔
+    </div>
+</div>
+
+<h2 style="color: #1F2937; font-size: 24px; font-weight: 700; margin: 0 0 15px 0; text-align: center;">
+    New Job Match Found!
+</h2>
+
+<p style="color: #4B5563; font-size: 16px; line-height: 1.6; margin: 0 0 20px 0; text-align: center;">
+    Hi <strong style="color: #E97730;">{{USER_NAME}}</strong>,
+</p>
+
+<p style="color: #4B5563; font-size: 15px; line-height: 1.7; margin: 0 0 25px 0;">
+    Our AI found a new job that matches your profile perfectly! 🎯
+</p>
+
+<!-- Job Card -->
+<div style="background-color: #FFFFFF; border: 2px solid #FED7AA; border-radius: 12px; padding: 25px; margin: 25px 0;">
+    <div style="display: inline-block; background-color: #E97730; color: white; font-size: 11px; font-weight: 600; padding: 4px 12px; border-radius: 50px; margin-bottom: 12px;">
+        ⚡ AI MATCH: {{MATCH_PERCENTAGE}}%
+    </div>
+
+    <h3 style="color: #1F2937; font-size: 20px; font-weight: 700; margin: 0 0 8px 0;">
+        {{JOB_TITLE}}
+    </h3>
+    <p style="color: #E97730; font-size: 15px; font-weight: 600; margin: 0 0 15px 0;">
+        🏢 {{COMPANY_NAME}}
+    </p>
+
+    <div style="height: 1px; background-color: #E5E7EB; margin: 15px 0;"></div>
+
+    <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+        <tr>
+            <td style="padding: 5px 0; color: #6B7280; font-size: 13px; width: 30%;">
+                📍 Location:
+            </td>
+            <td style="padding: 5px 0; color: #1F2937; font-size: 13px; font-weight: 500;">
+                {{JOB_LOCATION}}
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 5px 0; color: #6B7280; font-size: 13px;">
+                💰 Salary:
+            </td>
+            <td style="padding: 5px 0; color: #1F2937; font-size: 13px; font-weight: 500;">
+                {{JOB_SALARY}}
+            </td>
+        </tr>
+        <tr>
+            <td style="padding: 5px 0; color: #6B7280; font-size: 13px;">
+                ⏰ Type:
+            </td>
+            <td style="padding: 5px 0; color: #1F2937; font-size: 13px; font-weight: 500;">
+                {{JOB_TYPE}}
+            </td>
+        </tr>
+    </table>
+
+    <p style="color: #4B5563; font-size: 14px; line-height: 1.6; margin: 15px 0 0 0;">
+        {{JOB_DESCRIPTION}}
+    </p>
+</div>
+
+<!-- CTA Button -->
+<table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+    <tr>
+        <td align="center" style="padding: 15px 0;">
+            <a href="{{JOB_LINK}}" style="display: inline-block; padding: 14px 45px; background: linear-gradient(135deg, #E97730 0%, #D65A1A 100%); color: #FFFFFF; text-decoration: none; border-radius: 50px; font-size: 15px; font-weight: 600; box-shadow: 0 4px 14px rgba(233, 119, 48, 0.4);">
+                Apply Now →
+            </a>
+        </td>
+    </tr>
+</table>
+
+<p style="color: #9CA3AF; font-size: 12px; margin: 25px 0 0 0; text-align: center;">
+    Don't want these alerts? <a href="{{UNSUBSCRIBE_LINK}}" style="color: #E97730; text-decoration: none;">Manage preferences</a>
+</p>
+
+<p style="color: #6B7280; font-size: 14px; margin: 25px 0 0 0;">
+    Happy hunting! 🎯<br>
+    <strong style="color: #E97730;">The Searchera Team</strong>
+</p>
